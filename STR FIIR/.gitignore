@@ -1,0 +1,16 @@
+# STM32 build output
+Debug/
+Release/
+build/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# IDE workspace
+.metadata/
